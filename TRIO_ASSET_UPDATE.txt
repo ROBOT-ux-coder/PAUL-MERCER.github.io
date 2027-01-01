@@ -1,0 +1,6 @@
+TRIO asset update
+- Added the user's original TRIO — Framed • United poster.
+- Added all four user-supplied TRIO behind-the-scenes photographs.
+- No separate TRIO crew photograph was supplied; the page states this and uses the poster's team image only as part of the original poster.
+- Updated films.html to display the original poster and four BTS photographs.
+- Existing HOSPITALITY assets and page content retained.

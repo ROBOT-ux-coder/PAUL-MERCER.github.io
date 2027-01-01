@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SNAKE MAN — THE FINAL CREATION. An original universe developed over years by Paul Mercer.">
+    <title>SNAKE MAN — THE FINAL CREATION | Paul Mercer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ==================================
+           SNAKE MAN — EXCLUSIVE COLOUR THEME
+        ================================== */
+
+        :root {
+            --snake-emerald: #123C30;
+            --snake-background: #080D12;
+            --snake-gold: #B18B43;
+            --snake-jade: #368F82;
+            --snake-text: #D9E0DC;
+            --snake-muted: #AFC8BD;
+        }
+
+        body {
+            background-color: var(--snake-background) !important;
+            color: var(--snake-text);
+        }
+
+        header {
+            background-color: #080D12 !important;
+            border-bottom: 1px solid rgba(177, 139, 67, 0.3);
+        }
+
+        nav a {
+            color: #B9C9C1 !important;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--snake-gold) !important;
+        }
+
+        .hero {
+            background: linear-gradient(
+                135deg,
+                #123C30,
+                #080D12 85%
+            ) !important;
+            border: 1px solid rgba(177, 139, 67, 0.3);
+            padding: 55px 30px;
+            border-radius: 10px;
+        }
+
+        .hero h1 {
+            color: var(--snake-gold) !important;
+            letter-spacing: 5px;
+        }
+
+        .hero .subtitle {
+            color: var(--snake-jade) !important;
+            letter-spacing: 3px;
+        }
+
+        main section {
+            border-color: rgba(54, 143, 130, 0.2);
+        }
+
+        main section h2 {
+            color: var(--snake-gold) !important;
+            letter-spacing: 2px;
+        }
+
+        main section p {
+            color: #C5D0CA;
+            line-height: 1.9;
+        }
+
+        /* IMAGE PRESENTATION */
+
+        .snake-image {
+            margin: 35px auto;
+            text-align: center;
+        }
+
+        .snake-image img {
+            display: block;
+            width: 100%;
+            max-width: 850px;
+            max-height: 520px;
+            height: auto;
+            object-fit: contain;
+            margin: 0 auto;
+            border-radius: 8px;
+            border: 1px solid rgba(54, 143, 130, 0.3);
+        }
+
+        /* PROJECT STATISTICS */
+
+        .snake-statistics {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .snake-stat {
+            padding: 24px 12px;
+            background: linear-gradient(
+                145deg,
+                #123C30,
+                #0B1517
+            );
+            border: 1px solid rgba(177, 139, 67, 0.35);
+            border-radius: 8px;
+        }
+
+        .snake-stat strong {
+            display: block;
+            font-size: 2rem;
+            margin-bottom: 8px;
+            color: var(--snake-gold);
+        }
+
+        .snake-stat span {
+            font-size: 0.85rem;
+            color: #8FB8AA;
+            opacity: 0.9;
+        }
+
+        /* HIGHLIGHT SECTION */
+
+        .snake-highlight {
+            margin: 55px 0;
+            padding: 30px 0;
+            text-align: center;
+            border-top: 1px solid rgba(177, 139, 67, 0.4);
+            border-bottom: 1px solid rgba(177, 139, 67, 0.4);
+        }
+
+        .snake-highlight p {
+            font-size: 1.15rem;
+            line-height: 1.9;
+        }
+
+        .snake-highlight strong {
+            color: var(--snake-jade);
+        }
+
+        .snake-highlight h2 {
+            color: var(--snake-gold);
+        }
+
+        /* CLOSING SECTION */
+
+        .snake-ending {
+            text-align: center;
+            margin: 70px 0 40px;
+        }
+
+        .snake-ending h2 {
+            letter-spacing: 3px;
+            color: var(--snake-gold);
+        }
+
+        .snake-ending p {
+            color: var(--snake-muted);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #080D12 !important;
+            border-top: 1px solid rgba(177, 139, 67, 0.3);
+            color: #8FB8AA;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 700px) {
+            .snake-statistics {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .snake-stat {
+                padding: 18px 8px;
+            }
+
+            .snake-stat strong {
+                font-size: 1.6rem;
+            }
+
+            .snake-image img {
+                max-height: none;
+            }
+
+            .hero {
+                padding: 35px 18px;
+            }
+
+            .hero h1 {
+                letter-spacing: 3px;
+            }
+
+            .snake-highlight {
+                margin: 35px 0;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .snake-statistics {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav aria-label="Main navigation" class="nav">
+        <a class="brand" href="index.html">PAUL <span>MERCER</span></a>
+        <div class="navlinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="artist.html">Artist Statement</a>
+            <a href="philosophy.html">Philosophy</a>
+            <a href="influences.html">Influences</a>
+            <a href="skills.html">Skills</a>
+            <a href="films.html">Films</a>
+            <a href="screenplays.html">Screenplays</a>
+            <a aria-current="page" href="projects.html">Creative Projects</a>
+            <a href="explorations.html">Explorations</a>
+            <a href="awards.html">Awards</a>
+            <a href="journey.html">Journey</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main class="wrap">
+
+    <section class="hero">
+        <h1>SNAKE MAN</h1>
+        <p class="subtitle">THE FINAL CREATION</p>
+
+        <p>
+            Some worlds are discovered.<br>
+            Some worlds are created.<br>
+            And some worlds take years to understand.
+        </p>
+
+        <p>
+            A story that began years ago.<br>
+            A world that has never stopped growing.
+        </p>
+
+        <p>Not everything is meant to be revealed.</p>
+        <p>— PAUL MERCER</p>
+    </section>
+
+    <section>
+        <h2>A WORLD THAT GREW WITH TIME</h2>
+
+        <p>I began developing Snake Man when I was in 9th grade.</p>
+
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133804.png"
+                 alt="Snake Man — A World That Grew With Time">
+        </figure>
+
+        <p>
+            What started as an idea gradually became a world that continued
+            growing with me.
+        </p>
+
+        <p>
+            Years passed. The world developed. Its mysteries became deeper,
+            its journeys expanded, and its secrets became things I wanted
+            to protect until the right moment.
+        </p>
+
+        <p>I have spent years developing this story.</p>
+        <p>And I am still not finished.</p>
+    </section>
+
+    <section>
+        <h2>THREE FRAGMENTS. NO EXPLANATIONS.</h2>
+
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133813.png"
+                 alt="Snake Man — Three Fragments">
+        </figure>
+
+        <p>
+            You may notice something.<br>
+            You may form your own theories.<br>
+            You may believe you understand what you are seeing.
+        </p>
+
+        <p>But these are only fragments.</p>
+        <p>The complete picture remains hidden.</p>
+    </section>
+
+    <section>
+        <h2>BEYOND WHAT HAS BEEN REVEALED</h2>
+
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133821.png"
+                 alt="Snake Man — Beyond What Has Been Revealed">
+        </figure>
+
+        <p>Snake Man is not a project I want to rush.</p>
+
+        <p>
+            Its world contains mysteries, journeys, emotions and secrets
+            that I have spent years developing.
+        </p>
+
+        <p>
+            I have continued working on this universe long before considering
+            its production.
+        </p>
+
+        <p>
+            There is a difference between having a story and being prepared
+            to bring an entire world to the screen.
+        </p>
+
+        <p>I want to understand that difference before I begin.</p>
+    </section>
+
+    <section>
+        <h2>PROJECT INFORMATION</h2>
+
+        <div class="snake-statistics">
+            <div class="snake-stat">
+                <strong>9</strong>
+                <span>PLANNED SEASONS</span>
+            </div>
+
+            <div class="snake-stat">
+                <strong>6</strong>
+                <span>EPISODES PER SEASON</span>
+            </div>
+
+            <div class="snake-stat">
+                <strong>2023</strong>
+                <span>DEVELOPMENT BEGAN AROUND 9TH GRADE</span>
+            </div>
+
+            <div class="snake-stat">
+                <strong>IN DEVELOPMENT</strong>
+                <span>PRODUCTION STATUS</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>NOT YET READY.</h2>
+
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133826.png"
+                 alt="Snake Man — Not Yet Ready">
+        </figure>
+
+        <p>
+            I will not begin shooting Snake Man simply because I have spent
+            years developing it.
+        </p>
+
+        <p>
+            I want to approach its production with the experience, preparation,
+            vision and responsibility it deserves.
+        </p>
+
+        <p>I don't have a release date to announce.</p>
+
+        <p>
+            I don't want to promise something before I am ready to deliver it.
+        </p>
+
+        <p>
+            I would rather take the time this story needs than compromise
+            what I have spent years building.
+        </p>
+    </section>
+
+    <section>
+        <h2>A FINAL CREATION.</h2>
+
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133833.png"
+                 alt="Snake Man — A Final Creation">
+        </figure>
+
+        <p>
+            I have always believed that a story deserves more than simply
+            being completed.
+        </p>
+
+        <p>
+            It deserves to be understood, prepared for and brought to life
+            with intention.
+        </p>
+
+        <p>
+            Snake Man is intended to be my final creative project before
+            I retire from filmmaking.
+        </p>
+
+        <p>Not because I have nothing more to create.</p>
+
+        <p>
+            But because I want this particular world to receive everything
+            I have learned throughout my journey.
+        </p>
+
+        <p>I don't know when it will reach the screen.</p>
+
+        <p>
+            I only know that I am not willing to sacrifice its vision for
+            the sake of speed.
+        </p>
+    </section>
+
+    <section>
+        <h2>BEYOND THE SURFACE</h2>
+
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133838.png"
+                 alt="Snake Man — Beyond the Surface">
+        </figure>
+
+        <p>
+            There is more to this world than what appears before the eyes.
+        </p>
+
+        <p>
+            At first, it may seem like a journey through an unfamiliar world.
+            A world of strange encounters, unexpected discoveries,
+            extraordinary beings and events that seem impossible to explain.
+        </p>
+
+        <p>But appearances can be misleading.</p>
+
+        <p>
+            Behind every journey, there may be something waiting to be
+            understood. Behind every encounter, there may be a connection
+            that has not yet been discovered. And behind certain events,
+            there may be questions whose answers are far more complicated
+            than anyone could imagine.
+        </p>
+
+        <p>
+            SNAKE MAN is built around a world where mystery is not simply
+            something that happens to the characters. It becomes part of
+            their journeys, their decisions and the way they understand
+            the reality around them.
+        </p>
+
+        <p>
+            The storytelling moves through different experiences. There
+            are moments of discovery, moments of uncertainty, moments of
+            adventure and moments where the emotional weight of a situation
+            becomes more important than anything happening around it.
+        </p>
+
+        <p>Not every journey leads where it is expected to.</p>
+        <p>Not every encounter means what it appears to mean.</p>
+
+        <p>
+            And not every mystery exists for the reason the audience
+            initially believes.
+        </p>
+
+        <p>
+            I have always been interested in stories where the audience
+            is allowed to question what they are watching. Where an
+            apparently ordinary moment can carry a meaning that only
+            becomes clear much later. Where details that seem insignificant
+            at first gradually become part of a much larger picture.
+        </p>
+
+        <p>That philosophy has influenced the development of this world.</p>
+
+        <p>
+            There are elements of supernatural mystery, adventure, suspense,
+            thriller and emotional storytelling. But I don't want to define
+            this universe through genres alone. What matters to me is how
+            these different experiences connect, how the characters move
+            through them, and what those experiences eventually mean.
+        </p>
+
+        <p>
+            Some moments may make the audience curious about what exists
+            beyond the visible world.
+        </p>
+
+        <p>
+            Some may make them question the identity or intentions of
+            those they encounter.
+        </p>
+
+        <p>
+            Others may leave them thinking about the relationships between
+            people, the weight of their decisions and the consequences
+            that follow.
+        </p>
+
+        <p>
+            And sometimes, the most important part of a scene may not be
+            what happens in front of the audience, but what remains
+            unexplained after it ends.
+        </p>
+
+        <p>
+            There are mysteries within this world that I have deliberately
+            kept away from public descriptions. There are connections
+            I don't intend to explain through promotional material.
+            There are developments that should only make sense when the
+            complete story is experienced.
+        </p>
+
+        <p>
+            I don't want someone visiting this page to understand the
+            entire universe.
+        </p>
+
+        <p>
+            I want them to recognise that there is an entire universe
+            waiting beyond these fragments.
+        </p>
+
+        <p>
+            A world where the visible is only one part of the truth.
+        </p>
+
+        <p>
+            Where the past, the present and the unexplained may hold more
+            significance than they initially appear to.
+        </p>
+
+        <p>
+            Where a single revelation can change the way an audience
+            understands everything that came before it.
+        </p>
+
+        <p>
+            I have spent years developing this story, and I believe that
+            its mysteries deserve to be experienced rather than summarised.
+        </p>
+
+        <p>So I will leave certain questions unanswered.</p>
+        <p>Not because there is nothing to tell.</p>
+        <p>But because some answers belong to the story itself.</p>
+
+        <div class="snake-highlight">
+            <p><strong>THIS IS ONLY A GLIMPSE.</strong></p>
+            <p><strong>THE WORLD IS MUCH LARGER.</strong></p>
+            <p>
+                <strong>AND THE STORY HAS FAR MORE TO SAY THAN I AM
+                WILLING TO REVEAL.</strong>
+            </p>
+            <h2>SNAKE MAN.</h2>
+        </div>
+    </section>
+
+    <section class="snake-ending">
+        <figure class="snake-image">
+            <img src="assets/creative%20projects/snake%20man/Pasted%202027-01-01%20133844.png"
+                 alt="Snake Man — Final Image">
+        </figure>
+
+        <h2>SNAKE MAN</h2>
+
+        <p>Not ready to be revealed.</p>
+        <p>Not ready to be filmed.</p>
+        <p>Not forgotten.</p>
+
+        <p>The world continues to grow.</p>
+        <p>The mysteries remain.</p>
+        <p>And the story is not finished.</p>
+
+        <p>— PAUL MERCER</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>PAUL MERCER · FILMMAKER & SCREENWRITER · INDIA</p>
+    <p>Every story begins with an idea. Let's create something meaningful.</p>
+</footer>
+
+</body>
+</html>

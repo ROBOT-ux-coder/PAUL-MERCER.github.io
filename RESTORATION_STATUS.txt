@@ -1,0 +1,5 @@
+Restored full chapter text 02-11; full 8 exploration descriptions; 17 Absolute Resonance development sections in separate spoiler archive. Chapter 01 and Artist Statement already restored. Nine screenplay entries preserved from prior build. Some screenplay descriptions remain shortened. Available assets: one TRIO BTS image and one certificate PDF. Other original posters, photographs and screenplay PDFs not mounted; not represented as restored. Absolute Resonance section 01 is reconstructed from recovered synopsis/metadata, not verbatim; other sections transcribed from recovered messages. Spoiler archive is unlinked from public navigation.
+
+
+UPDATE — HOSPITALITY ASSETS
+The original HOSPITALITY poster, crew photograph, and four user-supplied behind-the-scenes images have been added to films.html under assets/hospitality/. The film page now displays these original assets and includes the film synopsis, release details, credits, and YouTube link. The rest of the portfolio has not been fully visually browser-tested.

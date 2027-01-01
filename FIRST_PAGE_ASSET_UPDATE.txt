@@ -1,0 +1,6 @@
+THE FIRST PAGE — ASSET UPDATE
+
+Added the exact poster image supplied by the user and the original 3-page screenplay PDF supplied by the user.
+Added a dedicated screenplay page containing the complete Logline, Synopsis, Creative Approach and Central Themes exactly as provided in the user's message.
+The screenplay listing now links to this page.
+No generated or internet-sourced replacement artwork was used.

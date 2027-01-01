@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Paul Mercer, filmmaker and screenwriter. ABOUT THE FILMMAKER. Psychological and emotionally driven cinema.">
+    <title>ABOUT THE FILMMAKER | Paul Mercer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ABOUT PAGE — VISUAL IDENTITY POSTERS */
+
+        .about-poster-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin: 50px 0;
+            align-items: center;
+        }
+
+        .about-poster {
+            margin: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: #080D12;
+        }
+
+        .about-poster img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            transition: transform 0.5s ease;
+        }
+
+        .about-poster:hover img {
+            transform: scale(1.025);
+        }
+
+        @media (max-width: 700px) {
+            .about-poster-gallery {
+                grid-template-columns: 1fr;
+                gap: 22px;
+                margin: 35px 0;
+            }
+
+            .about-poster {
+                max-width: 500px;
+                width: 100%;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">PAUL <span>MERCER</span></a>
+
+        <div class="navlinks">
+            <a href="index.html">Home</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="artist.html">Artist Statement</a>
+            <a href="philosophy.html">Philosophy</a>
+            <a href="influences.html">Influences</a>
+            <a href="skills.html">Skills</a>
+            <a href="films.html">Films</a>
+            <a href="screenplays.html">Screenplays</a>
+            <a href="projects.html">Creative Projects</a>
+            <a href="explorations.html">Explorations</a>
+            <a href="awards.html">Awards</a>
+            <a href="journey.html">Journey</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main class="wrap">
+
+    <div class="eyebrow">PAUL MERCER / PORTFOLIO</div>
+
+    <h1 class="grad">ABOUT THE FILMMAKER</h1>
+
+    <p>
+        Paul Mercer is an emerging filmmaker and screenwriter from
+        Dharmavaram, India, interested in human psychology, emotional
+        complexity, nonlinear storytelling and visual symbolism.
+    </p>
+
+    <p>
+        His creative development spans independent short films,
+        original screenplays, storytelling exercises and larger
+        projects in development. He approaches filmmaking as a
+        continuing process of learning, experimentation and collaboration.
+    </p>
+
+    <p>
+        His professional creative name is <strong>Paul Mercer</strong>;
+        his legal name is <strong>Shaik Shashavali</strong>.
+        Published film and certificate credits may use Shashavali,
+        Shaik Shashavalli or Paul Mercer, and are preserved as issued.
+    </p>
+
+    <!-- ABOUT PAGE VISUAL IDENTITY POSTERS -->
+
+    <section class="about-poster-gallery"
+             aria-label="About the filmmaker visual identity posters">
+
+        <figure class="about-poster">
+            <img
+                src="assets/posters/Pasted%202027-01-01%20144217.png"
+                alt="About the filmmaker visual identity poster one"
+                loading="eager">
+        </figure>
+
+        <figure class="about-poster">
+            <img
+                src="assets/posters/Pasted%202027-01-01%20144227.png"
+                alt="About the filmmaker visual identity poster two"
+                loading="eager">
+        </figure>
+
+    </section>
+
+    <div class="quote">
+        The human mind. The human heart. The stories between them.
+    </div>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Artist Statement</h3>
+            <p>A personal relationship with cinema.</p>
+            <a href="artist.html">Explore →</a>
+        </article>
+
+        <article class="card">
+            <h3>My Filmmaking Philosophy</h3>
+            <p>Understanding people rather than judging them.</p>
+            <a href="philosophy.html">Explore →</a>
+        </article>
+
+        <article class="card">
+            <h3>My Journey</h3>
+            <p>Eleven chapters of creative growth.</p>
+            <a href="journey.html">Explore →</a>
+        </article>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>PAUL MERCER · FILMMAKER & SCREENWRITER · INDIA</p>
+    <p>Every story begins with an idea. Let’s create something meaningful.</p>
+    <p>
+        <a href="mailto:friendtrue109@gmail.com">friendtrue109@gmail.com</a>
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+
+:root{color-scheme:dark;--bg:#080b12;--panel:#11182a;--panel2:#151e33;--txt:#edf2ff;--muted:#acb9d1;--violet:#8b7cff;--teal:#49d6c5;--line:#29334a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#241e45 0%,transparent 38%),radial-gradient(ellipse at 0% 45%,#0b353c 0%,transparent 32%),var(--bg);color:var(--txt);font:16px/1.75 system-ui,-apple-system,'Segoe UI',sans-serif}a{color:var(--teal)}a:hover{color:#fff}header{position:sticky;top:0;z-index:5;background:#080b12e8;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;gap:22px}.brand{font-weight:850;letter-spacing:.15em;color:white;text-decoration:none;white-space:nowrap}.brand span{color:var(--teal)}.navlinks{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}.navlinks a{font-size:12px;color:#c4cde3;text-decoration:none;padding:9px 10px;white-space:nowrap;border-radius:8px}.navlinks a:hover,.navlinks a[aria-current=page]{background:#25284d;color:white}.wrap{max-width:1080px;margin:auto;padding:68px 24px 95px}.eyebrow{text-transform:uppercase;letter-spacing:.23em;font-size:12px;font-weight:800;color:var(--teal)}h1{font-size:clamp(2.5rem,7vw,5.4rem);line-height:1.07;letter-spacing:-.05em;margin:16px 0 22px}h2{font-size:clamp(1.5rem,3.5vw,2.4rem);line-height:1.2;letter-spacing:-.025em;margin:34px 0 14px}h3{font-size:1.2rem;margin:24px 0 8px}p{color:#d0d9e9;max-width:77ch}li{color:#d0d9e9}.lead{font-size:clamp(1.1rem,2.3vw,1.4rem);color:#dce7f8;max-width:760px}.grad{background:linear-gradient(100deg,#b4aaff 10%,#49d6c5 80%);background-clip:text;-webkit-background-clip:text;color:transparent}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:28px 0}.card{background:linear-gradient(150deg,#17203a,#101724);border:1px solid #35405a;border-radius:19px;padding:25px;min-width:0;box-shadow:0 15px 40px #0002}.card h2,.card h3{margin-top:0}.card a{text-decoration:none}.tag{display:inline-block;border:1px solid #53627a;border-radius:30px;padding:4px 11px;font-size:12px;letter-spacing:.07em;color:#9ce9df;margin:3px 5px 5px 0}.button{display:inline-block;background:linear-gradient(100deg,var(--violet),#40b9b0);color:#080b12!important;padding:12px 20px;border-radius:12px;text-decoration:none;font-weight:800;margin:8px 10px 8px 0}.outline{background:transparent;color:var(--txt)!important;border:1px solid #7180a1}.quote{border-left:3px solid var(--teal);padding:14px 24px;margin:34px 0;background:#16283a;border-radius:0 12px 12px 0;font-size:1.23rem;color:#fff}.section{padding:20px 0;border-bottom:1px solid var(--line)}.meta{color:#a9b7d0;font-size:.95rem}.poster{max-width:100%;max-height:520px;object-fit:contain;border-radius:14px;border:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:32px 24px;text-align:center;color:var(--muted);font-size:13px}footer p{margin:auto}details{background:#141d30;border:1px solid #2b3a53;border-radius:13px;padding:15px 20px;margin:13px 0}summary{cursor:pointer;color:#fff;font-weight:700}details p{margin-bottom:4px}.tiny{font-size:13px;color:#9aa8c1}.hero{min-height:65vh;display:flex;flex-direction:column;justify-content:center}.hero h1{font-size:clamp(3.2rem,9vw,7.5rem)}@media(max-width:640px){.wrap{padding:44px 18px 65px}.nav{padding:10px}.brand{font-size:12px}.navlinks a{font-size:11px;padding:8px}.card{padding:20px}}
+
+/* HOSPITALITY film assets */
+.film-feature{display:grid;grid-template-columns:minmax(220px, .8fr) minmax(0,1.2fr);gap:28px;align-items:start;margin:24px 0}.film-poster,.crew-photo,.bts-gallery figure{margin:0}.film-poster img{display:block;width:100%;max-height:720px;object-fit:contain;object-position:top;border:1px solid var(--line);border-radius:14px}.film-details{min-width:0}.crew-photo{max-width:850px;margin:16px 0 28px}.crew-photo img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.bts-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}.bts-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid var(--line)}.bts-gallery figcaption{padding:5px 2px}@media(max-width:700px){.film-feature{grid-template-columns:1fr}.film-poster{max-width:420px}.bts-gallery{grid-template-columns:1fr}}.exploration-poster {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 24px 0;
+    border-radius: 8px;
+    object-fit: contain;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}.award-image {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+    object-fit: contain;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}.absolute-poster-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 45px 0;
+    align-items: start;
+}
+
+.absolute-poster-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: contain;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 768px) {
+    .absolute-poster-gallery {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin: 30px auto;
+    }
+}
+/* THE DAYS WE LOST — IMAGE GALLERY */
+
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 35px 0;
+    align-items: start;
+}
+
+.image-gallery img {
+    width: 100%;
+    max-width: 420px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+    .image-gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .image-gallery img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
